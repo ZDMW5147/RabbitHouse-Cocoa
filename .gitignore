@@ -1,0 +1,17 @@
+.tools/
+**/bin/
+**/obj/
+release/
+**/user-data/
+**/test-data/
+artifacts/rejected/
+*.user
+*.suo
+
+artifacts/
+.vs/
+__pycache__/
+*.pyc
+*.log
+*.bak
+.env

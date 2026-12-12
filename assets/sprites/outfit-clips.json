@@ -1,0 +1,21 @@
+{
+  "UseComputer": {
+    "frames": [
+      "computer.0",
+      "computer.1",
+      "computer.2",
+      "computer.3",
+      "computer.4",
+      "computer.5"
+    ],
+    "durations": [
+      150,
+      150,
+      150,
+      150,
+      150,
+      150
+    ],
+    "loop": true
+  }
+}

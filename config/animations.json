@@ -1,0 +1,2634 @@
+{
+  "version": 1,
+  "frames": {
+    "idle.0": {
+      "sheet": "cocoa-idle.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "idle.1": {
+      "sheet": "cocoa-idle.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "idle.2": {
+      "sheet": "cocoa-idle.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "idle.3": {
+      "sheet": "cocoa-idle.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "idle.4": {
+      "sheet": "cocoa-idle.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "idle.5": {
+      "sheet": "cocoa-idle.png",
+      "x": 768,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "running-right.0": {
+      "sheet": "cocoa-running-right.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "running-right.1": {
+      "sheet": "cocoa-running-right.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "running-right.2": {
+      "sheet": "cocoa-running-right.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "running-right.3": {
+      "sheet": "cocoa-running-right.png",
+      "x": 1152,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "running-right.4": {
+      "sheet": "cocoa-running-right.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "running-right.5": {
+      "sheet": "cocoa-running-right.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "running-right.6": {
+      "sheet": "cocoa-running-right.png",
+      "x": 768,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "running-right.7": {
+      "sheet": "cocoa-running-right.png",
+      "x": 1152,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "running-left.0": {
+      "sheet": "cocoa-running-left.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "running-left.1": {
+      "sheet": "cocoa-running-left.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "running-left.2": {
+      "sheet": "cocoa-running-left.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "running-left.3": {
+      "sheet": "cocoa-running-left.png",
+      "x": 1152,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "running-left.4": {
+      "sheet": "cocoa-running-left.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "running-left.5": {
+      "sheet": "cocoa-running-left.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "running-left.6": {
+      "sheet": "cocoa-running-left.png",
+      "x": 768,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "running-left.7": {
+      "sheet": "cocoa-running-left.png",
+      "x": 1152,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "waving.0": {
+      "sheet": "cocoa-waving.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "waving.1": {
+      "sheet": "cocoa-waving.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "waving.2": {
+      "sheet": "cocoa-waving.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "waving.3": {
+      "sheet": "cocoa-waving.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "jumping.0": {
+      "sheet": "cocoa-jumping.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "jumping.1": {
+      "sheet": "cocoa-jumping.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "jumping.2": {
+      "sheet": "cocoa-jumping.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "jumping.3": {
+      "sheet": "cocoa-jumping.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "jumping.4": {
+      "sheet": "cocoa-jumping.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "jumping.5": {
+      "sheet": "cocoa-jumping.png",
+      "x": 768,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "failed.0": {
+      "sheet": "cocoa-failed.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "failed.1": {
+      "sheet": "cocoa-failed.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "failed.2": {
+      "sheet": "cocoa-failed.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "failed.3": {
+      "sheet": "cocoa-failed.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "expressions.0": {
+      "sheet": "cocoa-expressions.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "expressions.1": {
+      "sheet": "cocoa-expressions.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "expressions.2": {
+      "sheet": "cocoa-expressions.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "expressions.3": {
+      "sheet": "cocoa-expressions.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "expressions.4": {
+      "sheet": "cocoa-expressions.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "expressions.5": {
+      "sheet": "cocoa-expressions.png",
+      "x": 768,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "touch.2": {
+      "sheet": "cocoa-touch.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "touch.3": {
+      "sheet": "cocoa-touch.png",
+      "x": 1152,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "touch.4": {
+      "sheet": "cocoa-touch.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "touch.6": {
+      "sheet": "cocoa-touch.png",
+      "x": 768,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "touch.7": {
+      "sheet": "cocoa-touch.png",
+      "x": 1152,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "rest.0": {
+      "sheet": "cocoa-rest.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "rest.1": {
+      "sheet": "cocoa-rest.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "rest.2": {
+      "sheet": "cocoa-rest.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "rest.3": {
+      "sheet": "cocoa-rest.png",
+      "x": 1152,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "rest.4": {
+      "sheet": "cocoa-rest.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "rest.5": {
+      "sheet": "cocoa-rest.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "rest.7": {
+      "sheet": "cocoa-rest.png",
+      "x": 1152,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "daily.0": {
+      "sheet": "cocoa-daily.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "daily.1": {
+      "sheet": "cocoa-daily.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "daily.2": {
+      "sheet": "cocoa-daily.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "daily.3": {
+      "sheet": "cocoa-daily.png",
+      "x": 1152,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "daily.4": {
+      "sheet": "cocoa-daily.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "daily.5": {
+      "sheet": "cocoa-daily.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "daily.6": {
+      "sheet": "cocoa-daily.png",
+      "x": 768,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "tidy-uniform.0": {
+      "sheet": "cocoa-tidy-uniform.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "tidy-uniform.1": {
+      "sheet": "cocoa-tidy-uniform.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "tidy-uniform.2": {
+      "sheet": "cocoa-tidy-uniform.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "tidy-uniform.3": {
+      "sheet": "cocoa-tidy-uniform.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "tidy-uniform.4": {
+      "sheet": "cocoa-tidy-uniform.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "tidy-uniform.5": {
+      "sheet": "cocoa-tidy-uniform.png",
+      "x": 768,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "computer.0": {
+      "sheet": "cocoa-computer.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256,
+      "headOnly": true
+    },
+    "computer.1": {
+      "sheet": "cocoa-computer.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256,
+      "headOnly": true
+    },
+    "computer.2": {
+      "sheet": "cocoa-computer.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256,
+      "headOnly": true
+    },
+    "computer.3": {
+      "sheet": "cocoa-computer.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256,
+      "headOnly": true
+    },
+    "computer.4": {
+      "sheet": "cocoa-computer.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256,
+      "headOnly": true
+    },
+    "computer.5": {
+      "sheet": "cocoa-computer.png",
+      "x": 768,
+      "y": 256,
+      "w": 384,
+      "h": 256,
+      "headOnly": true
+    },
+    "phone.0": {
+      "sheet": "cocoa-phone.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "phone.1": {
+      "sheet": "cocoa-phone.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "phone.2": {
+      "sheet": "cocoa-phone.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "phone.3": {
+      "sheet": "cocoa-phone.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "phone.4": {
+      "sheet": "cocoa-phone.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "phone.5": {
+      "sheet": "cocoa-phone.png",
+      "x": 768,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "fall.0": {
+      "sheet": "cocoa-fall.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "fall.1": {
+      "sheet": "cocoa-fall.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "fall.2": {
+      "sheet": "cocoa-fall.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "fall.3": {
+      "sheet": "cocoa-fall.png",
+      "x": 1152,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "fall.4": {
+      "sheet": "cocoa-fall.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "fall.5": {
+      "sheet": "cocoa-fall.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "fall.7": {
+      "sheet": "cocoa-fall.png",
+      "x": 1152,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "edge.0": {
+      "sheet": "cocoa-edge.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256,
+      "gripX": 197.87,
+      "gripY": 146.27
+    },
+    "edge.1": {
+      "sheet": "cocoa-edge.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "edge.2": {
+      "sheet": "cocoa-edge.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256,
+      "gripX": 186.13,
+      "gripY": 146.27
+    },
+    "edge.3": {
+      "sheet": "cocoa-edge.png",
+      "x": 1152,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "edge.4": {
+      "sheet": "cocoa-edge.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "edge.5": {
+      "sheet": "cocoa-edge.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "edge.6": {
+      "sheet": "cocoa-edge.png",
+      "x": 768,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "edge.7": {
+      "sheet": "cocoa-edge.png",
+      "x": 1152,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "calm.0": {
+      "sheet": "cocoa-calm.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "calm.1": {
+      "sheet": "cocoa-calm.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "calm.2": {
+      "sheet": "cocoa-calm.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "calm.3": {
+      "sheet": "cocoa-calm.png",
+      "x": 1152,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "calm.4": {
+      "sheet": "cocoa-calm.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "calm.5": {
+      "sheet": "cocoa-calm.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "calm.6": {
+      "sheet": "cocoa-calm.png",
+      "x": 768,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "calm.7": {
+      "sheet": "cocoa-calm.png",
+      "x": 1152,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "walk.0": {
+      "sheet": "cocoa-walk.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "walk.1": {
+      "sheet": "cocoa-walk.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "walk.2": {
+      "sheet": "cocoa-walk.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "walk.3": {
+      "sheet": "cocoa-walk.png",
+      "x": 1152,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "walk.4": {
+      "sheet": "cocoa-walk.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "walk.5": {
+      "sheet": "cocoa-walk.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "walk.6": {
+      "sheet": "cocoa-walk.png",
+      "x": 768,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "walk.7": {
+      "sheet": "cocoa-walk.png",
+      "x": 1152,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "gaze.0": {
+      "sheet": "cocoa-gaze.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "gaze.1": {
+      "sheet": "cocoa-gaze.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "gaze.2": {
+      "sheet": "cocoa-gaze.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "gaze.3": {
+      "sheet": "cocoa-gaze.png",
+      "x": 1152,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "gaze.4": {
+      "sheet": "cocoa-gaze.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "gaze.5": {
+      "sheet": "cocoa-gaze.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "gaze.6": {
+      "sheet": "cocoa-gaze.png",
+      "x": 768,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "gaze.7": {
+      "sheet": "cocoa-gaze.png",
+      "x": 1152,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "climb-up.0": {
+      "sheet": "cocoa-climb-up.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "climb-up.1": {
+      "sheet": "cocoa-climb-up.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "climb-up.2": {
+      "sheet": "cocoa-climb-up.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "climb-up.3": {
+      "sheet": "cocoa-climb-up.png",
+      "x": 1152,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "climb-down.0": {
+      "sheet": "cocoa-climb-down.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "climb-down.1": {
+      "sheet": "cocoa-climb-down.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "climb-down.2": {
+      "sheet": "cocoa-climb-down.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "climb-down.3": {
+      "sheet": "cocoa-climb-down.png",
+      "x": 1152,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "trip-tidy.0": {
+      "sheet": "cocoa-trip-tidy.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "trip-tidy.1": {
+      "sheet": "cocoa-trip-tidy.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "trip-tidy.2": {
+      "sheet": "cocoa-trip-tidy.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "trip-tidy.3": {
+      "sheet": "cocoa-trip-tidy.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "tickle-guard.0": {
+      "sheet": "cocoa-tickle-guard.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "tickle-guard.1": {
+      "sheet": "cocoa-tickle-guard.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "tickle-guard.2": {
+      "sheet": "cocoa-tickle-guard.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "tickle-guard.3": {
+      "sheet": "cocoa-tickle-guard.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "tickle-flee-left.0": {
+      "sheet": "cocoa-tickle-flee-left.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "tickle-flee-left.1": {
+      "sheet": "cocoa-tickle-flee-left.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "tickle-flee-left.2": {
+      "sheet": "cocoa-tickle-flee-left.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "tickle-flee-left.3": {
+      "sheet": "cocoa-tickle-flee-left.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "tickle-flee-right.0": {
+      "sheet": "cocoa-tickle-flee-right.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "tickle-flee-right.1": {
+      "sheet": "cocoa-tickle-flee-right.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "tickle-flee-right.2": {
+      "sheet": "cocoa-tickle-flee-right.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "tickle-flee-right.3": {
+      "sheet": "cocoa-tickle-flee-right.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "backstep-left.0": {
+      "sheet": "cocoa-backstep-left.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "backstep-left.1": {
+      "sheet": "cocoa-backstep-left.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "backstep-left.2": {
+      "sheet": "cocoa-backstep-left.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "backstep-right.0": {
+      "sheet": "cocoa-backstep-right.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "backstep-right.1": {
+      "sheet": "cocoa-backstep-right.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "backstep-right.2": {
+      "sheet": "cocoa-backstep-right.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "drag.0": {
+      "sheet": "cocoa-drag.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "dizzy-lift.0": {
+      "sheet": "cocoa-dizzy-lift.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "dizzy-lift.1": {
+      "sheet": "cocoa-dizzy-lift.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "dizzy-ground.0": {
+      "sheet": "cocoa-dizzy-ground.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "dizzy-ground.1": {
+      "sheet": "cocoa-dizzy-ground.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "dizzy-ground.2": {
+      "sheet": "cocoa-dizzy-ground.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "dizzy-ground.3": {
+      "sheet": "cocoa-dizzy-ground.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "dizzy-breath.0": {
+      "sheet": "cocoa-dizzy-breath.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "dizzy-breath.1": {
+      "sheet": "cocoa-dizzy-breath.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "dizzy-breath.2": {
+      "sheet": "cocoa-dizzy-breath.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "dizzy-breath.3": {
+      "sheet": "cocoa-dizzy-breath.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "dock-sides.0": {
+      "sheet": "cocoa-dock-sides.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256,
+      "gripX": 146.959,
+      "gripY": 113.949
+    },
+    "dock-sides.1": {
+      "sheet": "cocoa-dock-sides.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256,
+      "gripX": 146.959,
+      "gripY": 113.949
+    },
+    "dock-sides.2": {
+      "sheet": "cocoa-dock-sides.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256,
+      "gripX": 146.959,
+      "gripY": 113.949
+    },
+    "dock-sides.3": {
+      "sheet": "cocoa-dock-sides.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256,
+      "gripX": 234.597,
+      "gripY": 116.715
+    },
+    "dock-sides.4": {
+      "sheet": "cocoa-dock-sides.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256,
+      "gripX": 234.597,
+      "gripY": 116.715
+    },
+    "dock-sides.5": {
+      "sheet": "cocoa-dock-sides.png",
+      "x": 768,
+      "y": 256,
+      "w": 384,
+      "h": 256,
+      "gripX": 234.597,
+      "gripY": 116.715
+    },
+    "dock-bottom.0": {
+      "sheet": "cocoa-dock-bottom.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256,
+      "gripX": 223.402,
+      "gripY": 125.339
+    },
+    "dock-bottom-greet.0": {
+      "sheet": "cocoa-dock-bottom-greet.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256,
+      "gripX": 218.393,
+      "gripY": 166.317
+    },
+    "dock-bottom-greet.1": {
+      "sheet": "cocoa-dock-bottom-greet.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256,
+      "gripX": 217.902,
+      "gripY": 166.22
+    },
+    "fall-right.0": {
+      "sheet": "cocoa-fall-right.png",
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "fall-right.1": {
+      "sheet": "cocoa-fall-right.png",
+      "x": 384,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "fall-right.2": {
+      "sheet": "cocoa-fall-right.png",
+      "x": 768,
+      "y": 0,
+      "w": 384,
+      "h": 256
+    },
+    "fall-right.3": {
+      "sheet": "cocoa-fall-right.png",
+      "x": 0,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "fall-right.4": {
+      "sheet": "cocoa-fall-right.png",
+      "x": 384,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    },
+    "fall-right.5": {
+      "sheet": "cocoa-fall-right.png",
+      "x": 768,
+      "y": 256,
+      "w": 384,
+      "h": 256
+    }
+  },
+  "clips": {
+    "Idle": {
+      "frames": [
+        "idle.0",
+        "idle.1",
+        "idle.2",
+        "idle.3",
+        "idle.4",
+        "idle.5"
+      ],
+      "durations": [
+        2200,
+        800,
+        100,
+        130,
+        120,
+        1500
+      ],
+      "loop": true
+    },
+    "Daydream": {
+      "frames": [
+        "idle.0",
+        "idle.2",
+        "idle.3",
+        "idle.4",
+        "idle.5"
+      ],
+      "durations": [
+        1800,
+        150,
+        250,
+        160,
+        1800
+      ],
+      "loop": true
+    },
+    "Run.Right": {
+      "frames": [
+        "running-right.0",
+        "running-right.1",
+        "running-right.2",
+        "running-right.3",
+        "running-right.4",
+        "running-right.5",
+        "running-right.6",
+        "running-right.7"
+      ],
+      "durations": [
+        145,
+        145,
+        145,
+        145,
+        145,
+        145,
+        145,
+        145
+      ],
+      "loop": true
+    },
+    "Run": {
+      "frames": [
+        "running-right.0",
+        "running-right.1",
+        "running-right.2",
+        "running-right.3",
+        "running-right.4",
+        "running-right.5",
+        "running-right.6",
+        "running-right.7"
+      ],
+      "durations": [
+        145,
+        145,
+        145,
+        145,
+        145,
+        145,
+        145,
+        145
+      ],
+      "loop": true
+    },
+    "Evade.Right": {
+      "frames": [
+        "running-right.0",
+        "running-right.1",
+        "running-right.2",
+        "running-right.3",
+        "running-right.4",
+        "running-right.5",
+        "running-right.6",
+        "running-right.7"
+      ],
+      "durations": [
+        145,
+        145,
+        145,
+        145,
+        145,
+        145,
+        145,
+        145
+      ],
+      "loop": true
+    },
+    "Evade": {
+      "frames": [
+        "running-right.0",
+        "running-right.1",
+        "running-right.2",
+        "running-right.3",
+        "running-right.4",
+        "running-right.5",
+        "running-right.6",
+        "running-right.7"
+      ],
+      "durations": [
+        145,
+        145,
+        145,
+        145,
+        145,
+        145,
+        145,
+        145
+      ],
+      "loop": true
+    },
+    "Run.Left": {
+      "frames": [
+        "running-left.0",
+        "running-left.1",
+        "running-left.2",
+        "running-left.3",
+        "running-left.4",
+        "running-left.5",
+        "running-left.6",
+        "running-left.7"
+      ],
+      "durations": [
+        145,
+        145,
+        145,
+        145,
+        145,
+        145,
+        145,
+        145
+      ],
+      "loop": true
+    },
+    "Evade.Left": {
+      "frames": [
+        "running-left.0",
+        "running-left.1",
+        "running-left.2",
+        "running-left.3",
+        "running-left.4",
+        "running-left.5",
+        "running-left.6",
+        "running-left.7"
+      ],
+      "durations": [
+        145,
+        145,
+        145,
+        145,
+        145,
+        145,
+        145,
+        145
+      ],
+      "loop": true
+    },
+    "Wave": {
+      "frames": [
+        "waving.0",
+        "waving.1",
+        "waving.2",
+        "waving.1",
+        "waving.2",
+        "waving.1",
+        "waving.2",
+        "waving.3"
+      ],
+      "durations": [
+        200,
+        150,
+        200,
+        170,
+        200,
+        170,
+        200,
+        350
+      ],
+      "loop": false
+    },
+    "Jump": {
+      "frames": [
+        "jumping.0",
+        "jumping.1",
+        "jumping.2",
+        "jumping.3",
+        "jumping.4",
+        "jumping.5"
+      ],
+      "durations": [
+        130,
+        150,
+        145,
+        140,
+        170,
+        220
+      ],
+      "loop": false
+    },
+    "EdgeHide": {
+      "frames": [
+        "failed.0",
+        "failed.1",
+        "failed.2"
+      ],
+      "durations": [
+        170,
+        170,
+        170
+      ],
+      "loop": false
+    },
+    "Turn": {
+      "frames": [
+        "expressions.0",
+        "expressions.1",
+        "expressions.2",
+        "expressions.1"
+      ],
+      "durations": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "loop": false
+    },
+    "Confused": {
+      "frames": [
+        "expressions.0",
+        "expressions.1",
+        "expressions.2",
+        "expressions.1"
+      ],
+      "durations": [
+        320,
+        420,
+        320,
+        440
+      ],
+      "loop": true
+    },
+    "Happy": {
+      "frames": [
+        "expressions.3",
+        "expressions.4",
+        "expressions.3",
+        "expressions.4"
+      ],
+      "durations": [
+        260,
+        370,
+        300,
+        480
+      ],
+      "loop": true
+    },
+    "Proud": {
+      "frames": [
+        "expressions.5",
+        "expressions.3",
+        "expressions.5"
+      ],
+      "durations": [
+        650,
+        260,
+        650
+      ],
+      "loop": true
+    },
+    "Pet": {
+      "frames": [
+        "calm.0",
+        "calm.1",
+        "calm.0",
+        "calm.2"
+      ],
+      "durations": [
+        650,
+        500,
+        650,
+        650
+      ],
+      "loop": true
+    },
+    "Pet.Long": {
+      "frames": [
+        "calm.1",
+        "calm.2",
+        "calm.3",
+        "calm.0"
+      ],
+      "durations": [
+        600,
+        600,
+        450,
+        700
+      ],
+      "loop": true
+    },
+    "Tickle": {
+      "frames": [
+        "touch.2",
+        "touch.3",
+        "touch.2",
+        "touch.4"
+      ],
+      "durations": [
+        180,
+        180,
+        160,
+        200
+      ],
+      "loop": true
+    },
+    "Tickle.Alt": {
+      "frames": [
+        "touch.4",
+        "touch.2",
+        "touch.3",
+        "touch.4"
+      ],
+      "durations": [
+        160,
+        150,
+        160,
+        160
+      ],
+      "loop": true
+    },
+    "Tickle.Intense": {
+      "frames": [
+        "touch.3",
+        "touch.4",
+        "touch.2",
+        "touch.4"
+      ],
+      "durations": [
+        130,
+        140,
+        120,
+        140
+      ],
+      "loop": true
+    },
+    "Shy": {
+      "frames": [
+        "calm.3",
+        "calm.0",
+        "calm.3"
+      ],
+      "durations": [
+        900,
+        300,
+        800
+      ],
+      "loop": true
+    },
+    "Angry": {
+      "frames": [
+        "touch.6"
+      ],
+      "durations": [
+        1200
+      ],
+      "loop": true
+    },
+    "Surprised": {
+      "frames": [
+        "touch.7",
+        "touch.7",
+        "idle.0"
+      ],
+      "durations": [
+        250,
+        600,
+        400
+      ],
+      "loop": false
+    },
+    "Sit": {
+      "frames": [
+        "rest.0",
+        "rest.1"
+      ],
+      "durations": [
+        500,
+        1000
+      ],
+      "loop": false
+    },
+    "LegSwing": {
+      "frames": [
+        "rest.1",
+        "rest.2",
+        "rest.1",
+        "rest.3"
+      ],
+      "durations": [
+        300,
+        350,
+        300,
+        350
+      ],
+      "loop": true
+    },
+    "Yawn": {
+      "frames": [
+        "rest.1",
+        "rest.4",
+        "rest.4",
+        "rest.5"
+      ],
+      "durations": [
+        300,
+        700,
+        700,
+        350
+      ],
+      "loop": false
+    },
+    "Doze": {
+      "frames": [
+        "rest.5"
+      ],
+      "durations": [
+        1600
+      ],
+      "loop": true
+    },
+    "Sleep": {
+      "frames": [
+        "calm.4",
+        "calm.5",
+        "calm.6",
+        "calm.7",
+        "calm.6",
+        "calm.5"
+      ],
+      "durations": [
+        850,
+        700,
+        800,
+        1100,
+        800,
+        700
+      ],
+      "loop": true
+    },
+    "Wake": {
+      "frames": [
+        "rest.5",
+        "rest.1",
+        "rest.7",
+        "rest.1",
+        "rest.0",
+        "idle.0"
+      ],
+      "durations": [
+        300,
+        300,
+        600,
+        300,
+        350,
+        500
+      ],
+      "loop": false
+    },
+    "Stretch": {
+      "frames": [
+        "rest.7",
+        "rest.7",
+        "rest.0",
+        "idle.0"
+      ],
+      "durations": [
+        700,
+        700,
+        400,
+        600
+      ],
+      "loop": false
+    },
+    "Coffee": {
+      "frames": [
+        "daily.0",
+        "daily.1",
+        "daily.2",
+        "daily.1",
+        "daily.0"
+      ],
+      "durations": [
+        600,
+        700,
+        1100,
+        700,
+        600
+      ],
+      "loop": true
+    },
+    "Bread": {
+      "frames": [
+        "daily.3",
+        "daily.4",
+        "daily.5",
+        "daily.4",
+        "daily.3"
+      ],
+      "durations": [
+        600,
+        700,
+        1000,
+        700,
+        500
+      ],
+      "loop": true
+    },
+    "Groom": {
+      "frames": [
+        "idle.0",
+        "daily.6",
+        "daily.6",
+        "idle.0"
+      ],
+      "durations": [
+        300,
+        800,
+        500,
+        500
+      ],
+      "loop": false
+    },
+    "Tidy": {
+      "frames": [
+        "tidy-uniform.0",
+        "tidy-uniform.1",
+        "tidy-uniform.2",
+        "tidy-uniform.1",
+        "tidy-uniform.3",
+        "tidy-uniform.4",
+        "tidy-uniform.3",
+        "tidy-uniform.5"
+      ],
+      "durations": [
+        200,
+        260,
+        390,
+        160,
+        240,
+        420,
+        170,
+        410
+      ],
+      "loop": false
+    },
+    "UseComputer": {
+      "frames": [
+        "computer.0",
+        "computer.1",
+        "computer.2",
+        "computer.3",
+        "computer.4",
+        "computer.5"
+      ],
+      "durations": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ],
+      "loop": true
+    },
+    "UsePhone": {
+      "frames": [
+        "phone.0",
+        "phone.1",
+        "phone.2",
+        "phone.3",
+        "phone.4",
+        "phone.5"
+      ],
+      "durations": [
+        150,
+        150,
+        150,
+        150,
+        150,
+        260
+      ],
+      "loop": true
+    },
+    "Stumble": {
+      "frames": [
+        "idle.0",
+        "fall.0",
+        "fall.1"
+      ],
+      "durations": [
+        120,
+        260,
+        320
+      ],
+      "loop": false
+    },
+    "Fall": {
+      "frames": [
+        "fall.1",
+        "fall.2",
+        "fall.3"
+      ],
+      "durations": [
+        300,
+        650,
+        550
+      ],
+      "loop": false
+    },
+    "Fall.Alt": {
+      "frames": [
+        "fall.1",
+        "fall.3",
+        "fall.2"
+      ],
+      "durations": [
+        300,
+        600,
+        600
+      ],
+      "loop": false
+    },
+    "Sad": {
+      "frames": [
+        "fall.3",
+        "failed.1",
+        "failed.2",
+        "failed.3"
+      ],
+      "durations": [
+        500,
+        500,
+        600,
+        500
+      ],
+      "loop": true
+    },
+    "Recover": {
+      "frames": [
+        "fall.3",
+        "fall.4",
+        "fall.5",
+        "trip-tidy.0"
+      ],
+      "durations": [
+        250,
+        400,
+        550,
+        400
+      ],
+      "loop": false
+    },
+    "Dragged": {
+      "frames": [
+        "drag.0"
+      ],
+      "durations": [
+        800
+      ],
+      "loop": true
+    },
+    "Land": {
+      "frames": [
+        "fall.7",
+        "fall.5",
+        "idle.0"
+      ],
+      "durations": [
+        300,
+        250,
+        350
+      ],
+      "loop": false
+    },
+    "EdgePeek.Left": {
+      "frames": [
+        "edge.0",
+        "edge.1",
+        "edge.0",
+        "edge.1"
+      ],
+      "durations": [
+        1200,
+        500,
+        800,
+        650
+      ],
+      "loop": true
+    },
+    "EdgePeek.Right": {
+      "frames": [
+        "edge.2",
+        "edge.3",
+        "edge.2",
+        "edge.3"
+      ],
+      "durations": [
+        1200,
+        500,
+        800,
+        650
+      ],
+      "loop": true
+    },
+    "EdgePeek.Bottom": {
+      "frames": [
+        "edge.4",
+        "edge.5",
+        "edge.4",
+        "edge.5"
+      ],
+      "durations": [
+        1200,
+        500,
+        800,
+        650
+      ],
+      "loop": true
+    },
+    "EdgePeek": {
+      "frames": [
+        "edge.4",
+        "edge.5"
+      ],
+      "durations": [
+        1600,
+        800
+      ],
+      "loop": true
+    },
+    "EdgeReturn": {
+      "frames": [
+        "edge.6",
+        "edge.7",
+        "waving.1",
+        "idle.0"
+      ],
+      "durations": [
+        350,
+        350,
+        400,
+        500
+      ],
+      "loop": false
+    },
+    "EdgePeek.Dock.Left": {
+      "frames": [
+        "edge.0"
+      ],
+      "durations": [
+        1200
+      ],
+      "loop": false
+    },
+    "EdgePeek.Dock.Right": {
+      "frames": [
+        "edge.2"
+      ],
+      "durations": [
+        1200
+      ],
+      "loop": false
+    },
+    "Walk": {
+      "frames": [
+        "walk.0",
+        "walk.1",
+        "walk.2",
+        "walk.3"
+      ],
+      "durations": [
+        220,
+        220,
+        220,
+        220
+      ],
+      "loop": true
+    },
+    "Walk.Right": {
+      "frames": [
+        "walk.0",
+        "walk.1",
+        "walk.2",
+        "walk.3"
+      ],
+      "durations": [
+        220,
+        220,
+        220,
+        220
+      ],
+      "loop": true
+    },
+    "Walk.Left": {
+      "frames": [
+        "walk.4",
+        "walk.5",
+        "walk.6",
+        "walk.7"
+      ],
+      "durations": [
+        220,
+        220,
+        220,
+        220
+      ],
+      "loop": true
+    },
+    "Seek": {
+      "frames": [
+        "walk.0",
+        "walk.1",
+        "walk.2",
+        "walk.3"
+      ],
+      "durations": [
+        220,
+        220,
+        220,
+        220
+      ],
+      "loop": true
+    },
+    "Seek.Right": {
+      "frames": [
+        "walk.0",
+        "walk.1",
+        "walk.2",
+        "walk.3"
+      ],
+      "durations": [
+        220,
+        220,
+        220,
+        220
+      ],
+      "loop": true
+    },
+    "Seek.Left": {
+      "frames": [
+        "walk.4",
+        "walk.5",
+        "walk.6",
+        "walk.7"
+      ],
+      "durations": [
+        220,
+        220,
+        220,
+        220
+      ],
+      "loop": true
+    },
+    "Backstep": {
+      "frames": [
+        "backstep-right.0",
+        "backstep-right.1",
+        "backstep-right.2",
+        "backstep-right.1",
+        "backstep-right.2"
+      ],
+      "durations": [
+        140,
+        180,
+        150,
+        180,
+        350
+      ],
+      "loop": false
+    },
+    "Backstep.Right": {
+      "frames": [
+        "backstep-right.0",
+        "backstep-right.1",
+        "backstep-right.2",
+        "backstep-right.1",
+        "backstep-right.2"
+      ],
+      "durations": [
+        140,
+        180,
+        150,
+        180,
+        350
+      ],
+      "loop": false
+    },
+    "Backstep.Left": {
+      "frames": [
+        "backstep-left.0",
+        "backstep-left.1",
+        "backstep-left.2",
+        "backstep-left.1",
+        "backstep-left.2"
+      ],
+      "durations": [
+        140,
+        180,
+        150,
+        180,
+        350
+      ],
+      "loop": false
+    },
+    "Look.Left": {
+      "frames": [
+        "gaze.0",
+        "gaze.6",
+        "gaze.0"
+      ],
+      "durations": [
+        2000,
+        120,
+        900
+      ],
+      "loop": true
+    },
+    "Look.Right": {
+      "frames": [
+        "gaze.1",
+        "gaze.6",
+        "gaze.1"
+      ],
+      "durations": [
+        2000,
+        120,
+        900
+      ],
+      "loop": true
+    },
+    "Look.Up": {
+      "frames": [
+        "gaze.2",
+        "gaze.6",
+        "gaze.2"
+      ],
+      "durations": [
+        2000,
+        120,
+        900
+      ],
+      "loop": true
+    },
+    "Look.Down": {
+      "frames": [
+        "gaze.3",
+        "gaze.6",
+        "gaze.3"
+      ],
+      "durations": [
+        2000,
+        120,
+        900
+      ],
+      "loop": true
+    },
+    "Look": {
+      "frames": [
+        "gaze.0",
+        "gaze.1",
+        "gaze.2",
+        "gaze.3",
+        "gaze.7"
+      ],
+      "durations": [
+        650,
+        650,
+        550,
+        550,
+        700
+      ],
+      "loop": true
+    },
+    "Tilt": {
+      "frames": [
+        "gaze.4",
+        "gaze.5",
+        "gaze.7"
+      ],
+      "durations": [
+        800,
+        800,
+        700
+      ],
+      "loop": true
+    },
+    "Turn.Left": {
+      "frames": [
+        "gaze.7",
+        "gaze.0"
+      ],
+      "durations": [
+        200,
+        600
+      ],
+      "loop": false
+    },
+    "Turn.Right": {
+      "frames": [
+        "gaze.7",
+        "gaze.1"
+      ],
+      "durations": [
+        200,
+        600
+      ],
+      "loop": false
+    },
+    "ClimbUp": {
+      "frames": [
+        "climb-up.0",
+        "climb-up.1",
+        "climb-up.2",
+        "climb-up.3"
+      ],
+      "durations": [
+        175,
+        175,
+        175,
+        175
+      ],
+      "loop": true
+    },
+    "ClimbDown": {
+      "frames": [
+        "climb-down.0",
+        "climb-down.1",
+        "climb-down.2",
+        "climb-down.3"
+      ],
+      "durations": [
+        175,
+        175,
+        175,
+        175
+      ],
+      "loop": true
+    },
+    "BrushOff": {
+      "frames": [
+        "trip-tidy.0",
+        "trip-tidy.1",
+        "trip-tidy.0",
+        "trip-tidy.1",
+        "trip-tidy.2",
+        "trip-tidy.3",
+        "trip-tidy.2",
+        "trip-tidy.3"
+      ],
+      "durations": [
+        200,
+        190,
+        160,
+        190,
+        280,
+        190,
+        160,
+        880
+      ],
+      "loop": false
+    },
+    "TickleRecover": {
+      "frames": [
+        "tickle-guard.0"
+      ],
+      "durations": [
+        2350
+      ],
+      "loop": false
+    },
+    "GuardWaist": {
+      "frames": [
+        "tickle-guard.0",
+        "tickle-guard.1",
+        "tickle-guard.2",
+        "tickle-guard.3",
+        "tickle-guard.2"
+      ],
+      "durations": [
+        220,
+        600,
+        950,
+        800,
+        930
+      ],
+      "loop": false
+    },
+    "TickleFlee.Left": {
+      "frames": [
+        "tickle-flee-left.0",
+        "tickle-flee-left.1",
+        "tickle-flee-left.2",
+        "tickle-flee-left.3"
+      ],
+      "durations": [
+        130,
+        115,
+        130,
+        115
+      ],
+      "loop": true
+    },
+    "TickleFlee.Right": {
+      "frames": [
+        "tickle-flee-right.0",
+        "tickle-flee-right.1",
+        "tickle-flee-right.2",
+        "tickle-flee-right.3"
+      ],
+      "durations": [
+        130,
+        115,
+        130,
+        115
+      ],
+      "loop": true
+    },
+    "TickleFlee": {
+      "frames": [
+        "tickle-flee-right.0",
+        "tickle-flee-right.1",
+        "tickle-flee-right.2",
+        "tickle-flee-right.3"
+      ],
+      "durations": [
+        130,
+        115,
+        130,
+        115
+      ],
+      "loop": true
+    },
+    "Dragged.Dizzy": {
+      "frames": [
+        "dizzy-lift.0",
+        "dizzy-lift.1"
+      ],
+      "durations": [
+        260,
+        270
+      ],
+      "loop": true
+    },
+    "Dizzy": {
+      "frames": [
+        "dizzy-ground.0",
+        "dizzy-ground.1",
+        "dizzy-ground.2",
+        "dizzy-ground.3"
+      ],
+      "durations": [
+        330,
+        210,
+        350,
+        340
+      ],
+      "loop": true
+    },
+    "CatchBreath": {
+      "frames": [
+        "dizzy-breath.0",
+        "dizzy-breath.1",
+        "dizzy-breath.2",
+        "dizzy-breath.3",
+        "dizzy-breath.1",
+        "dizzy-breath.2",
+        "dizzy-breath.3"
+      ],
+      "durations": [
+        320,
+        260,
+        420,
+        330,
+        320,
+        320,
+        380
+      ],
+      "loop": false
+    },
+    "DockWave.Left": {
+      "frames": [
+        "dock-sides.0",
+        "dock-sides.1",
+        "dock-sides.2",
+        "dock-sides.1",
+        "dock-sides.2",
+        "dock-sides.1",
+        "dock-sides.0"
+      ],
+      "durations": [
+        100,
+        180,
+        180,
+        180,
+        180,
+        260,
+        300
+      ],
+      "loop": false
+    },
+    "DockWave.Right": {
+      "frames": [
+        "dock-sides.3",
+        "dock-sides.4",
+        "dock-sides.5",
+        "dock-sides.4",
+        "dock-sides.5",
+        "dock-sides.4",
+        "dock-sides.3"
+      ],
+      "durations": [
+        100,
+        180,
+        180,
+        180,
+        180,
+        260,
+        300
+      ],
+      "loop": false
+    },
+    "EdgePeek.Dock.Bottom": {
+      "frames": [
+        "dock-bottom.0"
+      ],
+      "durations": [
+        1200
+      ],
+      "loop": false
+    },
+    "EdgePeek.Dock": {
+      "frames": [
+        "dock-bottom.0"
+      ],
+      "durations": [
+        1200
+      ],
+      "loop": false
+    },
+    "DockWave": {
+      "frames": [
+        "dock-bottom-greet.0",
+        "dock-bottom-greet.1",
+        "dock-bottom-greet.0",
+        "dock-bottom-greet.1",
+        "dock-bottom-greet.0"
+      ],
+      "durations": [
+        205,
+        210,
+        215,
+        235,
+        515
+      ],
+      "loop": false
+    },
+    "Sad.Fallen": {
+      "frames": [
+        "fall.3",
+        "fall.2",
+        "fall.3"
+      ],
+      "durations": [
+        600,
+        450,
+        600
+      ],
+      "loop": true
+    },
+    "Angry.Fallen": {
+      "frames": [
+        "fall.3"
+      ],
+      "durations": [
+        1000
+      ],
+      "loop": true
+    },
+    "Stumble.Right": {
+      "frames": [
+        "walk.0",
+        "fall-right.0",
+        "fall-right.1"
+      ],
+      "durations": [
+        120,
+        260,
+        320
+      ],
+      "loop": false
+    },
+    "Fall.Right": {
+      "frames": [
+        "fall-right.1",
+        "fall-right.2",
+        "fall-right.3"
+      ],
+      "durations": [
+        300,
+        650,
+        550
+      ],
+      "loop": false
+    },
+    "Fall.Right.Alt": {
+      "frames": [
+        "fall-right.1",
+        "fall-right.3",
+        "fall-right.2"
+      ],
+      "durations": [
+        300,
+        600,
+        600
+      ],
+      "loop": false
+    },
+    "Sad.Fallen.Right": {
+      "frames": [
+        "fall-right.3",
+        "fall-right.2",
+        "fall-right.3"
+      ],
+      "durations": [
+        600,
+        450,
+        600
+      ],
+      "loop": true
+    },
+    "Angry.Fallen.Right": {
+      "frames": [
+        "fall-right.3"
+      ],
+      "durations": [
+        1000
+      ],
+      "loop": true
+    },
+    "Recover.Right": {
+      "frames": [
+        "fall-right.3",
+        "fall-right.4",
+        "fall-right.5",
+        "trip-tidy.0"
+      ],
+      "durations": [
+        250,
+        400,
+        550,
+        400
+      ],
+      "loop": false
+    }
+  }
+}

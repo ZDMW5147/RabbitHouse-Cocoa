@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Cocoa.Core/Cocoa.Core.csproj" />
+    <Project Path="src/Cocoa.Desktop/Cocoa.Desktop.csproj" />
+    <Project Path="src/Cocoa.Settings/Cocoa.Settings.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Cocoa.Tests/Cocoa.Tests.csproj" />
+    <Project Path="tests/Cocoa.WindowProbe/Cocoa.WindowProbe.csproj" />
+  </Folder>
+</Solution>

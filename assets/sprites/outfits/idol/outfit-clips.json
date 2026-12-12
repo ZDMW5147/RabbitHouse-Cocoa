@@ -1,0 +1,17 @@
+{
+  "EdgeReturn": {
+    "frames": [
+      "edge.6",
+      "edge.7",
+      "edge.7",
+      "idle.0"
+    ],
+    "durations": [
+      350,
+      350,
+      400,
+      500
+    ],
+    "loop": false
+  }
+}

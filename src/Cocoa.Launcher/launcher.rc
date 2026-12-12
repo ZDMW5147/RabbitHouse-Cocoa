@@ -1,0 +1,29 @@
+#include <winver.h>
+
+#define STRING_VALUE_(value) #value
+#define STRING_VALUE(value) STRING_VALUE_(value)
+
+1 ICON "assets/cocoa.ico"
+
+1 VERSIONINFO
+FILEVERSION COCOA_MAJOR,COCOA_MINOR,COCOA_PATCH,0
+PRODUCTVERSION COCOA_MAJOR,COCOA_MINOR,COCOA_PATCH,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Cocoa Desktop"
+            VALUE "FileVersion", STRING_VALUE(COCOA_VERSION)
+            VALUE "OriginalFilename", "Cocoa.Desktop.exe"
+            VALUE "ProductName", "Rabbit House Cocoa"
+            VALUE "ProductVersion", STRING_VALUE(COCOA_VERSION)
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

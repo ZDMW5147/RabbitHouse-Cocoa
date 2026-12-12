@@ -1,0 +1,32 @@
+{
+  "EdgeReturn": {
+    "frames": [
+      "edge.6",
+      "edge.7",
+      "edge.7",
+      "idle.0"
+    ],
+    "durations": [
+      350,
+      350,
+      400,
+      500
+    ],
+    "loop": false
+  },
+  "Wave": {
+    "frames": [
+      "waving.0",
+      "waving.1",
+      "waving.2",
+      "waving.3"
+    ],
+    "durations": [
+      400,
+      430,
+      190,
+      620
+    ],
+    "loop": false
+  }
+}

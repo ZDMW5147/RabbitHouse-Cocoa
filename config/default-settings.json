@@ -1,0 +1,20 @@
+{
+  "Version": 1,
+  "Mode": "Autonomous",
+  "Theme": "System",
+  "Backdrop": "MicaAlt",
+  "Activity": 1.0,
+  "Scale": 1.0,
+  "Topmost": true,
+  "Bubbles": true,
+  "Tickling": true,
+  "Tripping": true,
+  "ChaseCursor": true,
+  "EdgePeeking": true,
+  "HideOnFullscreen": true,
+  "StartWithWindows": false,
+  "RememberPosition": true,
+  "MonitorDevice": "",
+  "X": null,
+  "Y": null
+}
